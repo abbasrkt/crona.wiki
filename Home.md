@@ -1,7 +1,7 @@
 ### Welcome to the crona wiki!
 # ghgg
 ***
-
+[p2222](/p2)
 iyuy6
 ***
 yugyuy
